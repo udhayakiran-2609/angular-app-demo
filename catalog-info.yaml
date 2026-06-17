@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: angular-app-demo
+  description: angular-app-demo
+  annotations:
+    github.com/project-slug: udhayakiran-2609/angular-app-demo
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: angular-app-demo
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:default/angular-app-demo
